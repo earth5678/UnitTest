@@ -1,0 +1,16 @@
+{
+  "name": "merge-collections",
+  "version": "1.0.0",
+  "description": "ฟังก์ชันรวม 3 อาเรย์ตัวเลขให้เรียงจากน้อยไปมาก โดยไม่ใช้ sort function",
+  "main": "dist/merge.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3"
+  }
+}
